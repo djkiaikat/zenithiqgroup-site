@@ -1,0 +1,107 @@
+
+:root{
+    --navy:#0F172A;
+    --blue:#2563EB;
+    --cyan:#06B6D4;
+    --slate:#64748B;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+}
+
+.navbar{
+    background: var(--navy);
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    background:
+        linear-gradient(
+            135deg,
+            #0F172A 0%,
+            #1E3A8A 50%,
+            #2563EB 100%
+        );
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:1.25rem;
+    max-width:700px;
+}
+
+.btn-primary{
+    background:var(--blue);
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1D4ED8;
+}
+
+.section{
+    padding:100px 0;
+}
+
+.section-title{
+    margin-bottom:60px;
+}
+
+.venture-card{
+    border:none;
+    border-radius:20px;
+    transition:0.3s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.venture-card:hover{
+    transform:translateY(-8px);
+}
+
+.icon-box{
+    width:70px;
+    height:70px;
+    border-radius:15px;
+    background:#EFF6FF;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.services{
+    background:#F8FAFC;
+}
+
+.cta{
+    background:var(--navy);
+    color:white;
+}
+
+.footer{
+    background:#020617;
+    color:white;
+}
+
+.text-slate{
+    color:var(--slate);
+}
+
+.gradient-text{
+    background:linear-gradient(
+        90deg,
+        var(--blue),
+        var(--cyan)
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
