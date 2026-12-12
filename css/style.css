@@ -1,1 +1,87 @@
 
+.navbar {
+    background: #0F172A !important;
+}
+
+.navbar-brand {
+    color: #FFFFFF !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #CBD5E1 !important;
+}
+
+.nav-link:hover {
+    color: #06B6D4 !important;
+}
+
+.btn-primary {
+    background-color: #1E40AF;
+    border-color: #1E40AF;
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+.partner-btn {
+    background-color: #1E3A8A;
+    border-color: #1E3A8A;
+    color: white;
+    font-weight: 600;
+}
+
+.partner-btn:hover {
+    background-color: #1E40AF;
+    border-color: #1E40AF;
+}
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #0F172A 0%,
+        #1E3A8A 50%,
+        #2563EB 100%
+    );
+
+    color: white;
+    text-align: center;
+}
+.hero h1 {
+    color: white;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.hero p {
+    color: rgba(255,255,255,0.9);
+    font-size: 1.25rem;
+}
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(6,182,212,0.25),
+            transparent 40%
+        );
+
+    pointer-events: none;
+}
